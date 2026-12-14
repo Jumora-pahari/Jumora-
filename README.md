@@ -1,4 +1,4 @@
-# JUMORA WEB
+# JUMORA — Login / Sign-up UI
 
 ## Vercel settings
 - Framework Preset: Other
@@ -7,6 +7,10 @@
 - Build Command: npm run build
 - Output Directory: dist
 
-This project uses Expo with React Native Web. The web output is configured as `single` to avoid Expo Router static rendering; it does not use Expo Router.
+Upload these files to the root of the JUMORA-WEB repository and replace the existing files:
+- package.json
+- app.json
+- App.js
+- README.md
 
-After extracting this ZIP, upload the files inside this folder (not the ZIP itself) to the root of your `JUMORA-WEB` GitHub repository. Replace existing files when GitHub asks.
+IMPORTANT: This version provides the front-end login/sign-up screens only. The form does not create real accounts yet. Secure authentication, database storage, email verification, and server-side validation must be connected before public launch.
